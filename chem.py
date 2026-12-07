@@ -18,3 +18,10 @@ elif T < 100:
   st.success("Liquid water") 
 else: 
   st.warning("Gas (steam)")
+masses = {"H": 1.008, "C": 12.011, "O": 15.999} 
+st.title("Molar Mass Calculator") 
+c = st.number_input("Carbon atoms", 0, 20, 6) 
+h = st.number_input("Hydrogen atoms", 0, 40, 12) 
+o = st.number_input("Oxygen atoms", 0, 20, 6) 
+M = c*masses["C"] + h*masses["H"] + o*masses["O"] 
+st.metric("Molar mass", f"{M:.2f} g/mol")
