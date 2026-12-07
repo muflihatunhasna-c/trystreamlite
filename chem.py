@@ -25,3 +25,9 @@ h = st.number_input("Nitrogen atoms", 0, 40, 12)
 o = st.number_input("Iron atoms", 0, 20, 6) 
 M = c*masses["C"] + h*masses["H"] + o*masses["O"] 
 st.metric("Molar mass", f"{M:.2f} g/mol")
+import streamlit as st 
+st.title("pH Explorer") 
+pH = st.slider("pH", 0.0, 14.0, 7.0, 0.1) 
+# TODO 1: h = 10 ** (-pH)  (mol/L) 
+# TODO 2: show h with st.metric 
+# TODO 3: acidic / neutral / basic message
